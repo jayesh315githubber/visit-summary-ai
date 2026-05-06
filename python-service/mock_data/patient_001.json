@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "_id": "patient_001",
+  "name": "Jane Doe",
+  "dob": "1985-03-14",
+  "gender": "Female",
+  "diagnoses": ["Type 2 Diabetes Mellitus", "Essential Hypertension"],
+  "allergies": ["Penicillin"],
+  "primaryClinician": "Dr. Sarah Patel"
+}

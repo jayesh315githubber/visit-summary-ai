@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "patientId": "patient_001",
+  "lastUpdated": "2026-02-10",
+  "status": "ACTIVE",
+  "goals": [
+    {
+      "goal": "Reduce HbA1c to below 7.0%",
+      "target": "< 7.0%",
+      "current": "7.8%",
+      "status": "IN_PROGRESS",
+      "interventions": [
+        "Metformin 500mg twice daily",
+        "Diabetic diet — reduce refined carbohydrates",
+        "30 minutes walking 5x per week",
+        "Diabetes educator sessions monthly"
+      ]
+    },
+    {
+      "goal": "Control blood pressure",
+      "target": "< 130/80 mmHg",
+      "current": "142/90 mmHg",
+      "status": "IN_PROGRESS",
+      "interventions": [
+        "Lisinopril 10mg daily",
+        "Reduce sodium intake",
+        "Daily BP monitoring at home"
+      ]
+    },
+    {
+      "goal": "Reduce LDL cholesterol",
+      "target": "< 100 mg/dL",
+      "current": "112 mg/dL",
+      "status": "IN_PROGRESS",
+      "interventions": [
+        "Low-fat diet",
+        "Increase physical activity",
+        "Re-evaluate in 3 months — consider statin if no improvement"
+      ]
+    }
+  ]
+}

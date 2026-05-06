@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "encounters": [
+    {
+      "date": "2026-02-10",
+      "type": "Quarterly Diabetes Follow-up",
+      "clinician": "Dr. Sarah Patel",
+      "diagnoses": ["Type 2 Diabetes Mellitus", "Essential Hypertension"],
+      "keyFindings": "HbA1c improved from 8.1 to 7.8. BP moderately controlled at 138/88. Patient reported improved diet adherence. Metformin dose maintained at 500mg twice daily.",
+      "plan": "Continue current medications. Recheck HbA1c in 3 months. Dietary counseling referral placed."
+    },
+    {
+      "date": "2025-11-05",
+      "type": "Urgent Care Visit",
+      "clinician": "Dr. James Lee",
+      "diagnoses": ["Acute Upper Respiratory Infection"],
+      "keyFindings": "Patient presented with sore throat and low-grade fever. Rapid strep negative. Viral URI suspected.",
+      "plan": "Supportive care. Rest, hydration. Follow up if symptoms worsen after 5 days."
+    },
+    {
+      "date": "2025-08-15",
+      "type": "Quarterly Diabetes Follow-up",
+      "clinician": "Dr. Sarah Patel",
+      "diagnoses": ["Type 2 Diabetes Mellitus", "Essential Hypertension"],
+      "keyFindings": "HbA1c 8.1 — above target. BP 144/92 — elevated. Patient reports inconsistent medication adherence due to work schedule.",
+      "plan": "Increased counseling on medication adherence. Referred to diabetes educator. Continue lisinopril 10mg."
+    }
+  ]
+}

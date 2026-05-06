@@ -1,0 +1,18 @@
+[
+  {
+    "synthetic": true,
+    "sessionId": "sess_20260210",
+    "date": "2026-02-10",
+    "summary": "Patient reported improved diet adherence over past month. Denied chest pain or shortness of breath. BP measured at 138/88 in office. Labs reviewed — HbA1c 7.8, slight improvement. Plan discussed: continue current medications, recheck in 3 months."
+  },
+  {
+    "sessionId": "sess_20251105",
+    "date": "2025-11-05",
+    "summary": "Urgent visit for sore throat and fever. Primary diabetes and hypertension management not addressed at this visit. Viral URI diagnosed and managed."
+  },
+  {
+    "sessionId": "sess_20250815",
+    "date": "2025-08-15",
+    "summary": "HbA1c 8.1 — above target. Patient admitted inconsistent medication adherence. Stress at work cited as contributing factor. Diabetes educator referral placed. Lisinopril continued."
+  }
+]

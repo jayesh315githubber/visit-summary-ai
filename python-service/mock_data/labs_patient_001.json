@@ -1,0 +1,49 @@
+[
+  {
+    "synthetic": true,
+    "test": "HbA1c",
+    "result": "7.8%",
+    "referenceRange": "< 7.0%",
+    "status": "ABNORMAL",
+    "date": "2026-01-28",
+    "note": "Slightly above target. Trend improving from 8.1% in August."
+  },
+  {
+    "test": "Blood Pressure",
+    "result": "142/90 mmHg",
+    "referenceRange": "< 130/80 mmHg",
+    "status": "ABNORMAL",
+    "date": "2026-02-10",
+    "note": "Moderately elevated. On lisinopril 10mg daily."
+  },
+  {
+    "test": "Fasting Glucose",
+    "result": "148 mg/dL",
+    "referenceRange": "70-99 mg/dL",
+    "status": "ABNORMAL",
+    "date": "2026-01-28",
+    "note": "Elevated. Consistent with HbA1c result."
+  },
+  {
+    "test": "Creatinine",
+    "result": "0.9 mg/dL",
+    "referenceRange": "0.6-1.2 mg/dL",
+    "status": "NORMAL",
+    "date": "2026-01-28"
+  },
+  {
+    "test": "LDL Cholesterol",
+    "result": "112 mg/dL",
+    "referenceRange": "< 100 mg/dL",
+    "status": "ABNORMAL",
+    "date": "2026-01-28",
+    "note": "Mildly elevated. Consider statin if lifestyle modifications insufficient."
+  },
+  {
+    "test": "eGFR",
+    "result": "82 mL/min/1.73m²",
+    "referenceRange": "> 60 mL/min/1.73m²",
+    "status": "NORMAL",
+    "date": "2026-01-28"
+  }
+]
